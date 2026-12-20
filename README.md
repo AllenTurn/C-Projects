@@ -1,25 +1,38 @@
 # Learning C
 
-This repository documents my journey of learning the C programming language. It serves as a place to store my exercises, experiments, practice programs, and projects as I gradually improve my understanding of programming.
+[![C](https://img.shields.io/badge/C-C11-blue?logo=c&logoColor=white)](https://en.cppreference.com/w/c)
+[![Status](https://img.shields.io/badge/status-in%20progress-success)](#goal)
+[![Notes](https://img.shields.io/badge/notes-learning%20in%20public-blue)](#about)
 
-## About This Repository
+A pile of C exercises, experiments, and small programs from learning the language. The messy ones stay. A crash, a warning, or a pointer that did not point where I thought is usually the useful part.
 
-Here, I keep track of what I learn, the code I write, the mistakes I make, and the progress I achieve along the way. This repository represents my learning process, not just the finished results.
+## Contents
 
-## What You'll Find Here
+- [About](#about)
+- [What you'll find here](#what-youll-find-here)
+- [Layout](#layout)
+- [Running something](#running-something)
+- [Goal](#goal)
 
-- Basic C programming exercises
-- Variables, data types, and operators
-- Conditional statements and loops
-- Functions and arrays
-- Pointers and memory management
-- Structures and other C concepts
-- Small projects and experiments
+## About
 
-## Goal
+This repo is the record of learning C, not a set of finished answers. I keep the code, the mistakes, and whatever I figured out after something printed garbage or segfaulted. If a file only exists because I was trying to see what a pointer actually did, it still belongs here.
 
-My goal is to build a strong foundation in C programming by practicing consistently, exploring new concepts, learning from mistakes, and improving my coding skills over time.
+## What you'll find here
 
----
+- Short exercises on the basics: variables, types, and operators
+- `if`, loops, and the habit of checking the case I forgot
+- Functions, arrays, and strings
+- Pointers, stack and heap, and the `malloc` / `free` pairs I have to account for
+- Structs, headers, and how a program is split across files
+- Experiments that exist to poke at one thing until it makes sense
+- Small projects once that thing sticks
 
-*Every program is another step forward in my learning journey.*
+## Layout
+
+```text
+.
+├── exercises/      # one folder per topic, small programs
+├── experiments/    # throwaway code, including the versions that crash
+├── projects/       # slightly bigger programs, still mine
+└── notes/          # what broke, and what I had wrong
